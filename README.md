@@ -1,28 +1,19 @@
+### Hi, I'm Atharva 👋
 
-# Hello there <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="30px">
-![](https://komarev.com/ghpvc/?username=iatharva&style=flat-square)
-### I'm a Developer 🖥, Technophile, Philomath, and Student.
+Senior Software Engineer in Pune. I build and run backend systems for payments, in C#/.NET on Azure.
 
-- 👨🏽‍💻 I'm currently working in backend using <a href="https://dotnet.microsoft.com/">.NET</a> and Azure Services, etc.
-- 🧐 trying to learn new things every day and work on too many things. 😂
-- 📓 Fun fact: I like to play <a href="https://www.warframe.com/game">warframe </a>, <a href="https://overwatch.blizzard.com/en-us/">overwatch </a>🎮 and watch intriguing shows 📺 and movies 🎞(more about it <a href="https://www.instagram.com/ronin_daedalus/">here </a>).
-- To know more about me visit: <a href="https://iatharva.tech"> iatharva.tech </a>
+**Currently:** Senior SWE at thinkbridge. ASP.NET Web APIs on Azure (Functions, Service Bus, Redis, Key Vault) with MySQL.
 
-### I’m looking to collaborate on developing anything that will help people.
+**Building:** a few things of my own, at [labs.iatharva.tech](https://labs.iatharva.tech):
 
-[<img align="left" alt="iatharva_ | Twitter" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" />][twitter]
-[<img align="left" alt="Atharva I | linkedin" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" />][linkedin]
-[<img align="left" alt="iatharva | Stackoverflow" width="22px" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" />][StackOverflow]
-<a href="mailto:atharva464@gmail.com"> Send me a mail </a>
-<br>
+- **SettLock** is an encrypted secrets vault for small teams. Tauri v2 and Rust. No server to run; the vault is just a folder.
+- **Lumin Launcher** is a custom Android launcher.
+- **Azure Monitor** is a dashboard for Azure Functions, Logic Apps and App Insights health across environments.
 
-[twitter]: https://twitter.com/iatharva_ 
-[linkedin]: https://www.linkedin.com/in/iatharva/
-[stackoverflow]: https://stackoverflow.com/users/5891477/iatharva
-<br>
+**Writing:** [iatharva.tech/blog](https://iatharva.tech/blog.html). Mostly secrets handling, error monitoring, and the unglamorous parts of keeping software running in production.
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=iatharva&&show_icons=true&title_color=ffffff&icon_color=9a8a7a&text_color=daf7dc&bg_color=2b2b2b&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage" />
+**Also:** I run Git and open-source sessions for MCA students, and I'm usually watching something ([quotes I keep](https://www.instagram.com/ronin_daedalus/)).
 
+---
 
-
-![](https://hit.yhype.me/github/profile?user_id=25875102)
+[Website](https://iatharva.tech) · [LinkedIn](https://www.linkedin.com/in/iatharva) · [Stack Overflow](https://stackoverflow.com/users/5891477/iatharva) · atharva.ikhar@yahoo.com
